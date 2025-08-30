@@ -1,0 +1,14 @@
+This directory contains placeholder images for development.
+
+For production, replace these with actual artwork images:
+- artwork-1.jpg through artwork-6.jpg
+- artwork-1-cover.jpg through artwork-6-cover.jpg
+- artwork-1-evol-1.jpg through artwork-6-evol-1.jpg
+- avatar-placeholder.jpg
+- placeholder-evolving.jpg
+
+Image specifications:
+- Artwork images: 1024x1024px recommended
+- Cover images: 512x512px recommended
+- Evolution thumbnails: 256x256px recommended
+- Avatar: 128x128px recommended
